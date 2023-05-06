@@ -3,6 +3,10 @@ You can learn everything about the datapack here! (This page will be where all o
 
 ## 1.0.1
 * +Increased "Basic Handgun" Damage _(6 -> 7)_
+* +Reduced Minimum Chunk Spacing for Mesa Temples _(30 -> 20)_
+* +Reduced Average Chunk Spacing for Mesa Temples _(40 -> 30)_
+* =Added "Oak Treehouse" _(structure, overworld)_
+* -Fixed Warped Skeleton Skulls to not give Max HP _(1 -> 0)_
 
 ## 1.0.0
 * =Added a "Cosmic Sword" _(craftable)_
@@ -13,6 +17,7 @@ You can learn everything about the datapack here! (This page will be where all o
 * =Added "Graveyards" _(structure, overworld)_
 * =Added "Scouting Sites" _(structure, nether)_
 * =Added "End Shops" _(structure, end)_
+* =Added "Warped Skeletons" found below y-level 0 in Every Biome _(mob, hostile)_
 * =Added "Mesa Warriors" found in the Mesa Biome _(mob, hostile)_
 * =Added "Cursed Necromancers" found in Graveyards _(mob, hostile)_
 * =Added "Hovel Guardians" found in End Shops _(mob, hostile)_
