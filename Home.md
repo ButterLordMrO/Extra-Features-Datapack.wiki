@@ -2,7 +2,7 @@
 You can learn everything about the datapack here! (This page will be where all of the balance changes and new features will be logged)
 
 ## 1.0.1
-* + Increased "Basic Handgun" Damage _(6 -> 7)_
+* +Increased "Basic Handgun" Damage _(6 -> 7)_
 
 ## 1.0.0
 * = Added a "Cosmic Sword" _(craftable)_
