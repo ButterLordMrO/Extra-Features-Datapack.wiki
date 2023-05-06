@@ -5,14 +5,14 @@ You can learn everything about the datapack here! (This page will be where all o
 * +Increased "Basic Handgun" Damage _(6 -> 7)_
 
 ## 1.0.0
-* = Added a "Cosmic Sword" _(craftable)_
-* = Added a "Basic Handgun" _(craftable, lootable)_
-* = Added "Basic Bullets" _(craftable, lootable)_
-* = Added "Apple Pie" _(craftable)_
-* = Added "Mesa Temple" _(structure, overworld)_
-* = Added "Graveyards" _(structure, overworld)_
-* = Added "Scouting Sites" _(structure, nether)_
-* = Added "End Shops" _(structure, end)_
-* = Added "Mesa Warriors" found in the Mesa Biome _(mob, hostile)_
-* = Added "Cursed Necromancers" found in Graveyards _(mob, hostile)_
-* = Added "Hovel Guardians" found in End Shops _(mob, hostile)_
+* =Added a "Cosmic Sword" _(craftable)_
+* =Added a "Basic Handgun" _(craftable, lootable)_
+* =Added "Basic Bullets" _(craftable, lootable)_
+* =Added "Apple Pie" _(craftable)_
+* =Added "Mesa Temple" _(structure, overworld)_
+* =Added "Graveyards" _(structure, overworld)_
+* =Added "Scouting Sites" _(structure, nether)_
+* =Added "End Shops" _(structure, end)_
+* =Added "Mesa Warriors" found in the Mesa Biome _(mob, hostile)_
+* =Added "Cursed Necromancers" found in Graveyards _(mob, hostile)_
+* =Added "Hovel Guardians" found in End Shops _(mob, hostile)_
