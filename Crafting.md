@@ -9,6 +9,7 @@
 <br>
 
 > Apple Pie
+![applePieRecipe](https://user-images.githubusercontent.com/113079243/236689230-d71cb8a9-9efb-4b70-95aa-6ef3c3895fc7.png)
 
 </details>
 
