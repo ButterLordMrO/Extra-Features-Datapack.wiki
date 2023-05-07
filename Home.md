@@ -2,6 +2,7 @@
 You can learn everything about the datapack here! (This page will be where all of the balance changes and new features will be logged)
 
 ## 1.0.1
+* +Increased "Basic Bullet" Crafting Amount _(12 -> 16)_
 * +Increased "Basic Handgun" Damage _(6 -> 7)_
 * +Reduced Minimum Chunk Spacing for Mesa Temples _(30 -> 20)_
 * +Reduced Average Chunk Spacing for Mesa Temples _(40 -> 30)_
