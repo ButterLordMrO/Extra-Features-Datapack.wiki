@@ -26,7 +26,7 @@
 <br>
 
 > Basic Bullet ×16 <br>
-> <img src="https://user-images.githubusercontent.com/113079243/236689230-d71cb8a9-9efb-4b70-95aa-6ef3c3895fc7.png" width="350" height="250"/>
+> <img src="https://user-images.githubusercontent.com/113079243/236689681-edd9439e-1a6f-4634-892c-84dfd813c533.png" width="350" height="250"/>
 
 </details>
 
